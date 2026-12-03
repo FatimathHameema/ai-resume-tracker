@@ -81,7 +81,7 @@ AI-Resume-Tracker/
 ├── app.py                  # Main Streamlit application
 ├── requirements.txt        # Project dependencies
 ├── README.md               # Project documentation
-└── data/                   # Feedback or CSV data, if applicable
+└── feedback.csv            # Feedback/CSV data
 ```
 
 *The structure above is illustrative. Update it to reflect the actual files and folders in your repository.*
